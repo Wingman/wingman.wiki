@@ -92,7 +92,7 @@ Make sure you have checked out the [Setting up your workspace](https://github.co
 
 **Using the console**:
 
-1. Open a console window, `Command Prompt or cmd.exe` on Windows.
+1. Open a console window, `Command Prompt` or `cmd.exe` on Windows.
 
 2. Navigate to your plugin's root directory using the `cd` command.
 
