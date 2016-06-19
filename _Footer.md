@@ -1,0 +1,1 @@
+Please join our [Slack](http://wingman-slack.herokuapp.com/) if you notice anything wrong or would like to contribute to the wiki.
