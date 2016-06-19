@@ -18,13 +18,37 @@ Make sure you have checked out the [Setting up your workspace](https://github.co
 
 2. Annotate it with the `Plugin` class, like so:
 
- ![](http://i.imgur.com/AGiebYm.png)
+ ```java
+ @Plugin(
+         id = "MyPlugin",
+         name = "My Plugin",
+         version = "1.0.0",
+         description = ""
+ )
+ public class MyPlugin {
+ }
+ ```
 
 3. For this tutorial, set the id value to "MyPlugin", the name value to "My Plugin", the version value to "1.0.0" and leave the description empty. Keep in mind however that the client dislikes having multiple plugins loaded with the same ID, so make sure to release your plugin with a unique ID. The ID does not have to be the same as the plugin class name, but it is in this example.
 
 4. Create a new `public void` method named anything, preferably `activate`, and annotate it with Plugin.Activate.
 
- ![](http://i.imgur.com/wPdpBdw.png)
+ ```java
+ @Plugin(
+         id = "MyPlugin",
+         name = "My Plugin",
+         version = "1.0.0",
+         description = ""
+ )
+ public class MyPlugin {
+
+     @Plugin.Activate
+     public void activate() {
+         System.out.println("Hi there!");
+     }
+ }
+
+ ```
 
 ### Running/debugging the plugin
 
