@@ -2,8 +2,6 @@
 
 Welcome to the Wingman wiki!
 
-***
-
 ### General
 
 [Installing a plugin](https://github.com/Wingman/wingman/wiki/Installing-a-plugin)
