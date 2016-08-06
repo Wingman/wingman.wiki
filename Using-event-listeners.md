@@ -21,7 +21,7 @@ public class MyPlugin {
     }
 
     @EventCallback
-    public void msgReceived(MessageReceivedEvent e) {
+    public void messageReceived(MessageReceivedEvent e) {
         System.out.println(e.message.getSender() + ": " + e.message.getMessage());
     }
 }
