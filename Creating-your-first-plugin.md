@@ -29,7 +29,7 @@ Make sure you have checked out the [Setting up your workspace](https://github.co
  }
  ```
 
-3. For this tutorial, set the id value to "MyPlugin", the name value to "My Plugin", the version value to "1.0.0" and leave the description empty. Keep in mind however that the client dislikes having multiple plugins loaded with the same ID, so make sure to release your plugin with a unique ID. The ID does not have to be the same as the plugin class name, but it is in this example.
+3. For this tutorial, set the id value to "MyPlugin", the name value to "My Plugin", the version value to "1.0.0" and leave the description empty. Keep in mind however that the client dislikes having multiple plugins loaded with the same ID, so make sure to release your plugin with a unique ID. This can be done by adding a random string of characters to the end of the ID.
 
 4. Create a new `public void` method named anything, preferably `activate`, and annotate it with Plugin.Activate.
 
