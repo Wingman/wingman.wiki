@@ -14,7 +14,7 @@ Make sure you have checked out the [Setting up your workspace](https://github.co
 
 ### Creating the plugin
 
-1. Navigate to the Gradle directory `src\main\java`, and create a new package called `com.<your GitHub name>.myplugin`, then create a class named `MyClass` inside that package. 
+1. Navigate to the Gradle directory `src\main\java`, and create a new package called `com.<your GitHub name>.myplugin`, then create a class named `MyPlugin` inside that package. 
 
 2. Annotate it with the `Plugin` class, like so:
 
