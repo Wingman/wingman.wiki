@@ -8,7 +8,7 @@ Locating plugins is done using the [reflections](https://github.com/ronmamo/refl
 
 It takes the plugin classes and wraps them using the PluginContainer class. This class tries to locate the PluginDependency/PluginDependencies, Plugin.Setup, Plugin.Activate, Plugin.Deactivate, Plugin.Refresh and Plugin.Helper annotations, setting the PluginContainer's fields to whatever the annotations are annotated to.
 
-Here it also makes sure that you don't load a plugin that you've already loaded. It determines if you've done this by keeping a set of IDs of previously loaded plugins. This means that plugin makers should take care of having a very unique plugin ID for their plugin.
+Here it also makes sure that you don't load a plugin that you've already loaded. It determines if you've done this by keeping a set of IDs of previously loaded plugins. This means that plugin makers should take care of having a very unique plugin ID for their plugin. This can be done by appending a string of random characters to it.
 
 ### Parsing dependencies
 
