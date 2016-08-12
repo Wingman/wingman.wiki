@@ -16,7 +16,7 @@ Since you might want your plugin to depend on another plugin, there is plugin de
 
 ```java
 @PluginDependency(
-        id = "DevUtils",
+        id = "DevUtils-bA5UvUk4V",
         minVersion = "1.0.0"
 )
 ```
