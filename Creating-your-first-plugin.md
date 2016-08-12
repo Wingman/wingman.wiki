@@ -10,7 +10,7 @@ Make sure you have checked out the [Setting up your workspace](https://github.co
 
 4. Add `maven { url "https://jitpack.io" }` to the bottom of the `repositories` block. This allows us to use GitHub repositories as dependencies.
 
-5. Add `compile 'com.github.Wingman:wingman:VERSION'` to the top of the `dependencies` block, where `VERSION` is to be replaced by the latest Wingman release version found [here](https://github.com/Wingman/wingman/releases/latest). Example: `com.github.Wingman:wingman:1.116.1`.
+5. Add `compile 'com.github.Wingman:wingman:VERSION'` to the top of the `dependencies` block, where `VERSION` is to be replaced by the latest Wingman release version found [here](https://github.com/Wingman/wingman/releases/latest). You can also opt-in to use `com.github.Wingman:wingman:-SNAPSHOT` if you want your plugin to always use the latest API.
 
 ### Creating the plugin
 
