@@ -6,7 +6,7 @@ Make sure you have checked out the [Setting up your workspace](https://github.co
 
 2. Open the `build.gradle` file in the project's root directory.
 
-3. Change whatever version identifier is located after `sourceCompatibility` to 1.7.
+3. Change whatever version identifier is located after `sourceCompatibility` to 1.8.
 
 4. Add `maven { url "https://jitpack.io" }` to the bottom of the `repositories` block. This allows us to use GitHub repositories as dependencies.
 
