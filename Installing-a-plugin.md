@@ -13,8 +13,7 @@ If you encounter issues while trying to install a plugin, and you believe they a
 
  Replace `<USERNAME>` with the name of the user account you're currently logged in as on your computer.
 
-2. Obtain the plugin, preferably an archived (.jar) version of it (Example: [wingman-defaultplugins](https://github.com/Wingman/wingman-defaultplugins/releases) provides Wingman-defaultplugins.jar containing a few select plugins).
-
+2. Obtain the plugin, preferably an archived (.jar) version of it.
 3. If the plugin you're installing consists of one or more .jar file(s), place them inside the `plugins` folder.
 
- Otherwise, if the plugin files contain a `resources` folder, it can be assumed that all files and folders near that folder can safely be put in the `plugins` folder. 
+Otherwise, if the plugin files contain a `resources` folder, it can be assumed that all files and folders near that folder can safely be put in the `plugins` folder. 
