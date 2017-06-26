@@ -2,7 +2,7 @@
 
 An event callback is an instance method annotated with EventCallback. For it to be registered as one, the first parameter must also be of a type extending Event.
 
-Event callbacks are registered by calling the `PluginManager.registerEventClass(instance)` method in a plugin's Plugin.Setup annotated method, where instance is an instance of a class containing an event callback.
+Event callbacks are registered by calling the `PluginHelper#registerEventClass(instance)` method in a plugin's Plugin.Setup annotated method, where instance is an instance of a class containing an event callback.
 
 Let's try this in practice:
 
@@ -15,9 +15,12 @@ Let's try this in practice:
 )
 public class MyPlugin {
 
+    @Plugin.Helper
+    public PluginHelper helper;
+
     @Plugin.Setup
     public void setup() {
-        PluginManager.registerEventClass(this);
+        helper.registerEventClass(this);
     }
 
     @EventCallback
@@ -33,7 +36,7 @@ Here we define an event callback for the MessageReceivedEvent, and then register
 
 ### The callback calling process
 
-The callback calling process is handled solely by the client. There are code transformers that inject calls to `PluginManager.callEvent(Event)` in the OSRS gamepack, so that when that part of the OSRS code is called, a Wingman event is triggered. Rest assured knowing that the event system is quite optimized, so if no callbacks have been registered for an event, it won't try to invoke any.
+The callback calling process is handled solely by the client. There are code transformers that inject calls to `Event.callEvent(Event)` in the OSRS gamepack, so that when that part of the OSRS code is called, a Wingman event is triggered. Rest assured knowing that the event system is quite optimized, so if no callbacks have been registered for an event, it won't try to invoke any.
 
 ### The callback registering process
 
