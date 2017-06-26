@@ -12,16 +12,16 @@ Here it also makes sure that you don't load a plugin that you've already loaded.
 
 ### Parsing dependencies
 
-Since you might want your plugin to depend on another plugin, there is plugin dependency functionality. To specify that you want to depend on for example version 1.0.0 of the [Developer Utilities](https://github.com/Wingman/wingman-defaultplugins/tree/master/src/main/java/com/wingman/defaultplugins/devutils) plugin:
+Since you might want your plugin to depend on another plugin, there is plugin dependency functionality. To specify that you want to depend on for example the newest version of the [Developer Utilities](https://github.com/Wingman/wingman/tree/master/src/main/java/com/wingman/defaultplugins/devutils) plugin:
 
 ```java
 @PluginDependency(
-        id = "DevUtils-bA5UvUk4V",
-        minVersion = "1.0.0"
+        id = "DevUtils-defaultplugins",
+        version = ">=0.0.1"
 )
 ```
 
-The dependency parser will make sure that a user has a plugin with the ID `DevUtils` of atleast version `1.0.0`. An exception will be thrown if the user's DevUtils plugin is outdated, or if it's simply missing. Plugin versions are parsed by removing all dots from them, and then comparing them to another. If you have DevUtils 1.1.0 installed and a plugin depends on DevUtils 1.1.5, 110 is compared to 115. Since 110 is less than 115, an exception is thrown.
+The dependency parser will then make sure that a user has a plugin with the ID `DevUtils-defaultplugins` of atleast version `0.0.1`. An exception will be thrown if the user's DevUtils plugin is outdated, or if it's simply missing. Plugin versions are based on [Semantic Versioning](http://semver.org).
 
 After this, plugins are sorted topologically, as to load dependencies before dependants.
 
